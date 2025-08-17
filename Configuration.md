@@ -69,4 +69,4 @@ Let us understand each parameter.
 
 ## Advanced:
 - token_lifetime_seconds: Lifetime of Frigate token in seconds. Leave it as default.
-- image_resampling: Algorithm to use to resample the image. Refer to https://pillow.readthedocs.io/en/stable/reference/Image.html
+- image_resampling: Algorithm to use to resample the image. Refer to https://pillow.readthedocs.io/en/stable/handbook/concepts.html#concept-filters
