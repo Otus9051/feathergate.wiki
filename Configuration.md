@@ -42,9 +42,9 @@ Let us understand each parameter.
 
 ## Frigate:
 - base_url: This is the URL of your Frigate instance. E.g.: https://10.0.0.16:8971
-- username: This is the username of an user (preferably with admin priviledges) of your Frigate instance.
+- username: This is the username of an user (preferably with viewer privileges (v0.16 onwards)) of your Frigate instance.
 - password: This is the password of the user.
-- camera_names: This is a list consisting of all the camera names that you want to include here. Note that these are case sensitive and should match perfectly with the names in your Frigate instance. We encourage the number of cameras to be divisible equally by the `grid_rows` and `grid_cols` variables.
+- camera_names: This is a list consisting of all the camera names that you want to include in the viewer. Note that camera_name is case sensitive and should be the same as the names in your Frigate instance. We encourage the number of cameras to be divisible equally by the `grid_rows` and `grid_cols` variables.
 
 ## Display:
 - resolution: This is the native resolution of your display. Use [Width, Height] measurements in pixels.
